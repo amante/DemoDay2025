@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Data Analytics — DemoDay 2025</title>
+  <meta name="description" content="DemoDay 2025 — sitio estático con secciones SRO, Data Analytics, Learning & Development y Omnichannel." />
+  
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%231f2937'/%3E%3Cpath fill='%23fff' d='M16 8a8 8 0 100 16 8 8 0 000-16zm0 3a5 5 0 110 10 5 5 0 010-10z'/%3E%3C/svg%3E" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    [data-animate] { opacity: 0; transform: translateY(8px); animation: fadeInUp .6s ease forwards; }
+    [data-animate][data-delay="1"] { animation-delay: .05s; }
+    [data-animate][data-delay="2"] { animation-delay: .1s; }
+    [data-animate][data-delay="3"] { animation-delay: .15s; }
+    [data-animate][data-delay="4"] { animation-delay: .2s; }
+    @keyframes fadeInUp { to { opacity: 1; transform: translateY(0); } }
+  </style>
+</head>
+<body class="min-h-screen bg-gradient-to-b from-slate-50 to-slate-100 text-slate-800">
+  <header class="max-w-6xl mx-auto px-6 py-8 flex items-center justify-between">
+    <a href="./index.html" class="flex items-center gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-500 rounded-xl">
+      <svg aria-hidden="true" class="w-9 h-9 text-slate-800" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="5" y="8" width="38" height="32" rx="9" class="fill-slate-900"/>
+        <path d="M14 24h20" stroke="white" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="18" cy="24" r="2.5" fill="white"/>
+        <circle cx="30" cy="24" r="2.5" fill="white"/>
+      </svg>
+      <div>
+        <h1 class="text-2xl font-semibold leading-tight">DemoDay 2025</h1>
+        <p class="text-sm text-slate-500">Compañía · Iniciativas</p>
+      </div>
+    </a>
+    <span class="text-xs text-slate-400 select-none">v1.0.0</span>
+  </header>
+  <main class="max-w-6xl mx-auto px-6 pb-16">
+
+    <section class="mb-8" data-animate>
+      <h2 class="text-3xl font-bold tracking-tight">Data Analytics</h2>
+      <p class="mt-2 text-slate-600 max-w-3xl">Casos de analítica descriptiva, predictiva y prescriptiva. Desde tableros hasta modelos productivos.</p>
+    </section>
+    <section class="grid md:grid-cols-2 gap-6">
+      <div class="rounded-2xl bg-white/80 ring-1 ring-slate-200 p-6 shadow-sm">
+        <h3 class="text-lg font-semibold mb-2">Casos destacados</h3>
+        <ul class="list-disc pl-5 space-y-1 text-slate-700">
+          <li>Forecast de demanda y optimización de stock</li>
+          <li>Churn y propensión de compra</li>
+          <li>Segmentación de clientes y RFM</li>
+          <li>Monitoreo de NPS y satisfacción</li>
+        </ul>
+      </div>
+      <div class="rounded-2xl bg-white/80 ring-1 ring-slate-200 p-6 shadow-sm">
+        <h3 class="text-lg font-semibold mb-2">Tecnologías</h3>
+        <div class="grid grid-cols-3 gap-3 text-sm text-slate-700">
+          <span class="rounded-lg bg-emerald-50 px-3 py-2">Python</span>
+          <span class="rounded-lg bg-emerald-50 px-3 py-2">SQL</span>
+          <span class="rounded-lg bg-emerald-50 px-3 py-2">dbt</span>
+          <span class="rounded-lg bg-emerald-50 px-3 py-2">Power BI</span>
+          <span class="rounded-lg bg-emerald-50 px-3 py-2">BigQuery</span>
+          <span class="rounded-lg bg-emerald-50 px-3 py-2">Airflow</span>
+        </div>
+      </div>
+    </section>
+
+    <footer class="mt-14 text-center text-xs text-slate-500">
+      © 2025 Compañía. Todos los derechos reservados · <span class="text-slate-400">DemoDay 2025</span>
+    </footer>
+  </main>
+</body>
+</html>
